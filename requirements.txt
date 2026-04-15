@@ -1,0 +1,2 @@
+# Root convenience requirements for backend setup.
+-r pd_backend/requirements.txt

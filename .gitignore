@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Model training artifacts (keep only trained models)
+pd_model_training/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+nohup.out
+
+# Backend
+pd_backend/calibration_data/
+pd_backend/personal_models/
+pd_backend/test_eeg_files/
+
+# Flutter
+pd_fog_detector/.dart_tool/
+pd_fog_detector/build/
+pd_fog_detector/.flutter-plugins-dependencies
+pd_fog_detector/ios/Pods/
+pd_fog_detector/ios/.symlinks/
